@@ -43,6 +43,7 @@ rail-record/
 
 - GitHub（このリポジトリ）：翻刻・照合記録・メモなどのテキスト
 - Google ドライブ（umayado17 の `pub/rail-record`）：PDF・画像などの資料 https://drive.google.com/drive/folders/1StdwsDc-wroC4bsM4VE_EFS88wXyGlLo
+  - `0681.pdf`：底本の画像（国立公文書館デジタルアーカイブから取得、全8ページ）https://drive.google.com/file/d/1SJnJaeWRCKZTehmfPaWbHRby9WnyG_Z1/view
 
 ## 底本
 
