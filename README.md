@@ -29,15 +29,32 @@ rail-record/
 ├── README.md
 ├── honkoku/
 │   └── M43_goryobo_densha_kyoto.md
-└── shogo/
-    ├── 01_chatgpt_shohan.md
-    ├── 02_chatgpt_fb.md
-    ├── 03_gemini_fb.md
-    └── 04_muse_gaibu_shogo.md
+├── shogo/
+│   ├── 01_chatgpt_shohan.md
+│   ├── 02_chatgpt_fb.md
+│   ├── 03_gemini_fb.md
+│   └── 04_muse_gaibu_shogo.md
+└── chosa/
+    └── muse/
+        └── SHIJISHO.md
 ```
 
 - `honkoku/M43_goryobo_densha_kyoto.md`：翻刻の正本（第7版）。ページごとに翻刻と現代語訳を並べ、末尾に照合記録を置く
 - `shogo/`：照合の経緯。各AIから受け取った翻刻・指摘をそのまま残す。番号は受け取った順。翻刻の正本に反映済みの内容も、経緯として消さない
+- `chosa/muse/`：Museの調査報告。`SHIJISHO.md` が Muse 向けの指示書
+
+## 書き込みのルール
+
+```
+honkoku/     Claudeだけが直す
+shogo/       Claudeが受け取った順に追加する
+chosa/muse/  Museが直接pushする
+```
+
+- `honkoku/`（正本）を直すのはClaudeだけ。他のAIの読みは、Claudeが画像で確かめてから採否を決め、照合記録に残す
+- `shogo/`：ChatGPT・Geminiなどの結果は、ノリさんが貼ったものをClaudeが番号を付けてそのまま保存する。中身は書き換えない
+- `chosa/muse/`：Museは自分の調査報告をここに直接pushする。`honkoku/` と `shogo/` は編集しない
+- README.md の「ノリさんの見立て」は、ノリさんの言葉以外で書き換えない
 
 ## 置き場の分け方
 
